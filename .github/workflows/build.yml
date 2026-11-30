@@ -1,0 +1,74 @@
+name: Build iPhone app
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build (unsigned)
+        id: build
+        run: |
+          xcodebuild -version
+          if xcodebuild -project PocketVR.xcodeproj -target PocketVR -configuration Release -sdk iphoneos \
+              SYMROOT="$PWD/build" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+              build > build.log 2>&1; then
+            echo "ok=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+          fi
+          grep -E "error:|warning:" build.log | sort -u | head -80 || true
+          tail -30 build.log
+
+      - name: Package IPA
+        if: steps.build.outputs.ok == '1'
+        run: |
+          mkdir -p Payload
+          cp -R build/Release-iphoneos/PocketVR.app Payload/
+          zip -qry PocketVR.ipa Payload
+          ls -lh PocketVR.ipa
+
+      - name: Publish to Releases
+        if: steps.build.outputs.ok == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest PocketVR.ipa --target "$GITHUB_SHA" \
+            --title "ポケットVR 最新ビルド" \
+            --notes "PocketVR.ipa をダウンロードして、README の手順でiPhoneに入れてください。（commit ${GITHUB_SHA::7}）"
+
+      - name: Save build log to the ci-logs branch
+        if: always()
+        run: |
+          mkdir -p /tmp/ci
+          grep -E "error:|warning:" build.log | sort -u > /tmp/ci/errors.txt || true
+          tail -200 build.log > /tmp/ci/tail.txt || true
+          echo "ok=${{ steps.build.outputs.ok }} sha=$GITHUB_SHA run=$GITHUB_RUN_ID" > /tmp/ci/status.txt
+          git config user.name "pocketvr-ci"
+          git config user.email "pocketvr-ci@users.noreply.github.com"
+          git checkout --orphan ci-logs-tmp
+          git rm -rfq --cached .
+          cp /tmp/ci/* .
+          git add -f errors.txt tail.txt status.txt
+          git commit -qm "build log $GITHUB_SHA"
+          git push -f origin HEAD:ci-logs
+
+      - name: Fail if the build failed
+        if: steps.build.outputs.ok != '1'
+        run: exit 1
