@@ -89,16 +89,18 @@ final class Panel {
     /// overlay: always drawn on top (for head-locked UI).
     init(_ width: CGFloat, _ height: CGFloat, pxPerM: CGFloat = 1400, overlay: Bool = false,
          painter: @escaping (CGRect) -> Void) {
-        plane = SCNPlane(width: width, height: height)
+        self.pxPerM = pxPerM
+        self.painter = painter
         let m = SCNMaterial()
         m.lightingModel = .constant
         m.writesToDepthBuffer = false
         if overlay { m.readsFromDepthBuffer = false }
-        plane.materials = [m]
-        node = SCNNode(geometry: plane)
-        if overlay { node.renderingOrder = 1000 }
-        self.pxPerM = pxPerM
-        self.painter = painter
+        let p = SCNPlane(width: width, height: height)
+        p.materials = [m]
+        let n = SCNNode(geometry: p)
+        if overlay { n.renderingOrder = 1000 }
+        plane = p
+        node = n
         redraw()
     }
 
