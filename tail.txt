@@ -1,0 +1,200 @@
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: c90be5d8f1d3d85e5e6bedffc660ce3a
+Build description path: /Users/runner/work/pocket-vr/pocket-vr/build/XCBuildData/c90be5d8f1d3d85e5e6bedffc660ce3a.xcbuilddata
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+    cd /Users/runner/work/pocket-vr/pocket-vr/PocketVR.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -o /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/pocket-vr/pocket-vr/build
+    cd /Users/runner/work/pocket-vr/pocket-vr/PocketVR.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pocket-vr/pocket-vr/build
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR-9f13cc1e8cd701e6858552d4f08dd23c-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/pocket-vr/pocket-vr/PocketVR.xcodeproj
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR-9f13cc1e8cd701e6858552d4f08dd23c-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos
+    cd /Users/runner/work/pocket-vr/pocket-vr/PocketVR.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/pocket-vr/pocket-vr/build/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/pocket-vr/pocket-vr/PocketVR.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pocket-vr/pocket-vr/build/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR.hmap (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR.DependencyStaticMetadataFileList (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR.DependencyMetadataFileList (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-project-headers.hmap (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-own-target-headers.hmap (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-generated-files.hmap (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-all-target-headers.hmap (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-all-non-framework-target-headers.hmap (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR_const_extract_protocols.json (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.SwiftFileList (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.SwiftConstValuesFileList (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.LinkFileList (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR-OutputFileMap.json (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    write-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR-OutputFileMap.json
+
+MkDir /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    /bin/mkdir -p /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app
+
+MkDir /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_output/unthinned (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    /bin/mkdir -p /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_output/thinned (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    /bin/mkdir -p /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Assets.xcassets (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Assets.xcassets --compile /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region ja --target-device iphone --minimum-deployment-target 16.0 --platform iphoneos --bundle-identifier com.riseusagi.pocketvr --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileAssetCatalogVariant thinned /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Assets.xcassets (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/actool /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Assets.xcassets --compile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region ja --target-device iphone --minimum-deployment-target 16.0 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver PocketVR normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PocketVR -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos -F /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-generated-files.hmap -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-own-target-headers.hmap -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-project-headers.hmap -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/include -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR-Swift.h -working-directory /Users/runner/work/pocket-vr/pocket-vr -no-emit-module-separately-wmo
+
+SwiftCompile normal arm64 Compiling\ AppDelegate.swift,\ Drawing.swift,\ Game.swift,\ Hands.swift,\ Settings.swift,\ Sound.swift,\ StartViewController.swift,\ VRViewController.swift,\ World.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/pocket-vr/pocket-vr/PocketVR/AppDelegate.swift /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Drawing.swift /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Game.swift /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Hands.swift /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Settings.swift /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Sound.swift /Users/runner/work/pocket-vr/pocket-vr/PocketVR/StartViewController.swift /Users/runner/work/pocket-vr/pocket-vr/PocketVR/VRViewController.swift /Users/runner/work/pocket-vr/pocket-vr/PocketVR/World.swift /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'PocketVR' from project 'PocketVR')
+
+CompileSwift normal arm64 (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    
+
+SwiftDriver\ Compilation PocketVR normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PocketVR -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos -F /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-generated-files.hmap -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-own-target-headers.hmap -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-project-headers.hmap -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/include -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR-Swift.h -working-directory /Users/runner/work/pocket-vr/pocket-vr -no-emit-module-separately-wmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling AppDelegate.swift, Drawing.swift, Game.swift, Hands.swift, Settings.swift, Sound.swift, StartViewController.swift, VRViewController.swift, World.swift, GeneratedAssetSymbols.swift (in target 'PocketVR' from project 'PocketVR')
+
+SwiftDriver\ Compilation\ Requirements PocketVR normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PocketVR -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos -F /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-generated-files.hmap -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-own-target-headers.hmap -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR-project-headers.hmap -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/include -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR-Swift.h -working-directory /Users/runner/work/pocket-vr/pocket-vr -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/PocketVR-Swift.h /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR-Swift.h (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR-Swift.h -o /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/DerivedSources/PocketVR-Swift.h
+
+Copy /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.swiftmodule (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.swiftmodule /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.swiftdoc (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.swiftdoc /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.abi.json (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.abi.json /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.swiftsourceinfo (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.swiftsourceinfo /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/PocketVR normal (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -Os -L/Users/runner/work/pocket-vr/pocket-vr/build/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos -F/Users/runner/work/pocket-vr/pocket-vr/build/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos -filelist /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.LinkFileList -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.swiftmodule -o /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/PocketVR
+
+LinkAssetCatalog /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Assets.xcassets (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-linkAssetCatalog --thinned /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app --plist-output /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/AppIcon60x60@2x.png (in target 'PocketVR' from project 'PocketVR')
+note: Emplaced /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/Assets.car (in target 'PocketVR' from project 'PocketVR')
+note: Emplaced /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/AppIcon76x76@2x~ipad.png (in target 'PocketVR' from project 'PocketVR')
+
+ProcessInfoPlistFile /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/Info.plist /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Info.plist (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-infoPlistUtility /Users/runner/work/pocket-vr/pocket-vr/PocketVR/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/assetcatalog_generated_info.plist -requiredArchitecture arm64 -o /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/Info.plist
+
+ExtractAppIntentsMetadata (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name PocketVR --sdk-root /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk --xcode-version 16F6 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.riseusagi.pocketvr --output /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/PocketVR --dependency-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR_dependency_info.dat --stringsdata-file /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.SwiftFileList --metadata-file-list /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/Objects-normal/arm64/PocketVR.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-01 11:15:25.671 appintentsmetadataprocessor[3931:15093] Starting appintentsmetadataprocessor export
+2026-12-01 11:15:25.695 appintentsmetadataprocessor[3931:15093] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/PocketVR --scan-folder /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/Frameworks --scan-folder /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/PlugIns --scan-folder /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/SystemExtensions --scan-folder /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/Extensions --platform iphoneos --toolchain /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+GenerateDSYMFile /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app.dSYM /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/PocketVR (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/PocketVR -o /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app.dSYM
+
+AppIntentsSSUTraining (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/Info.plist --temp-dir-path /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/ssu --bundle-id com.riseusagi.pocketvr --product-path /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app --extracted-metadata-path /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app/Metadata.appintents --metadata-file-list /Users/runner/work/pocket-vr/pocket-vr/build/PocketVR.build/Release-iphoneos/PocketVR.build/PocketVR.DependencyMetadataFileList --archive-ssu-assets
+2026-12-01 11:15:25.770 appintentsnltrainingprocessor[3936:15113] Parsing options for appintentsnltrainingprocessor
+2026-12-01 11:15:25.772 appintentsnltrainingprocessor[3936:15113] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-RegisterExecutionPolicyException /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app
+
+Validate /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    builtin-validationUtility /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app (in target 'PocketVR' from project 'PocketVR')
+    cd /Users/runner/work/pocket-vr/pocket-vr
+    /usr/bin/touch -c /Users/runner/work/pocket-vr/pocket-vr/build/Release-iphoneos/PocketVR.app
+
+** BUILD SUCCEEDED **
+
